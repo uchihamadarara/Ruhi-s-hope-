@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Live Voice App",
+  "description": "A real-time voice conversation app using Gemini 3.1 Flash Live Preview API.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
